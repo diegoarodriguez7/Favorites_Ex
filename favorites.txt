@@ -1,5 +1,11 @@
+<<<<<<< HEAD
 Thai Food 
 Sushi
 Pizza 
 Burgers
 Steak
+=======
+The Mask
+Jurrasic Park
+Mortal Kombat
+>>>>>>> movies
